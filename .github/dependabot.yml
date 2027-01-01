@@ -4,6 +4,12 @@ updates:
     directory: /
     schedule:
       interval: monthly
+    groups:
+      # one PR a month; DevExpress on its own, its upgrades wait for HexEditorControl
+      devexpress:
+        patterns: ["DevExpress*"]
+      nuget:
+        patterns: ["*"]
     ignore:
       # .NET 11 packages (11.x) not for now
       - dependency-name: System.Text.Encoding.CodePages

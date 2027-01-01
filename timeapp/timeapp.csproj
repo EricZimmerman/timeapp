@@ -12,7 +12,7 @@
     <Product>TimeApp</Product>
     <Description>A basic time app with millisecond precision</Description>
     <Copyright>Eric R. Zimmerman 2027</Copyright>
-    <Version>2026.10.0</Version>
+    <Version>2027.1.1</Version>
     <!-- the version without +<commit> -->
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
     <ApplicationIcon>SandTimer.ico</ApplicationIcon>
